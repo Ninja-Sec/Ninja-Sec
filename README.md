@@ -40,11 +40,13 @@ As a member of **#AntiSec**, I believe in open-source ethics, exposing weaknesse
 
 I enjoy exploring the inner workings of games — not to cheat, but to understand systems deeply. My modding work includes:
 
-- **Destiny / Destiny 2**  
+- **Destiny / Destiny 2**
+  - Xbox S/X In game modding of status, weapons, and shaders.
   - Memory manipulation, save file editing, data extraction.
   - Reverse engineering game logic and networking protocols.
 
-- **GTA V / GTA VI (Research Phase)**  
+- **GTA V / GTA VI (Research Phase)**
+  - Xbox S/X In game modding of cars, cash, status, and missions.
   - Script injection, modding via ScriptHookV and similar tools.
   - Understanding game state, AI behavior, and asset loading.
 
@@ -57,7 +59,7 @@ I enjoy exploring the inner workings of games — not to cheat, but to understan
 - **Dishonored / Dishonored 2**  
   - Console command injection, save file tampering, and level scripting.
 
-> 🛠️ Tools: Cheat Engine, x64dbg, IDA Pro (Free), Ghidra, Python scripts, custom loaders.
+> 🛠️ Tools: XVDTool, Xbox-WinFSP, DLSSTweak, x64dbg, IDA Pro (Free), Ghidra, Python scripts, custom loaders.
 
 ---
 
