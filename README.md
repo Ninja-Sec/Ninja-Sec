@@ -76,8 +76,8 @@ I enjoy exploring the inner workings of games — not to cheat, but to understan
 
 ## 📬 Let’s Connect
 
-- **Twitter**: [@AntiSecJester]([https://x.com/antisecjester]) *(if applicable)*
-- **Telegram**: `@AntiSecJester` *(if applicable)*
+- **Twitter**: [@AntiSecJester]([https://x.com/antisecjester])
+- **Telegram**: `@AntiSecJester` 
 
 ---
 
