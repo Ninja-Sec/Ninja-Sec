@@ -1,12 +1,12 @@
 # 🛡️ About Me: `ninjasec`  
-> *Ethical Hacker | Exploit Researcher | Game Modder | Coder*  
+> *"Ethical" Hacker | Exploit "Researcher" | Game Modder | Coder*  
 > Member of **#AntiSec** — Committed to transparency, security research, and pushing boundaries responsibly.
 
 ---
 
 ## 🔍 Who I Am
 
-I'm `ninjasec`, a security researcher and software hacker with a focus on **exploit discovery**, **code vulnerability analysis**, and **creative code manipulation**. My work centers around understanding how systems fail — and how to fix them.
+I'm `NinjaSec`, a security researcher and software hacker with a focus on **exploit discovery**, **code vulnerability analysis**, and **creative code manipulation**. My work centers around understanding how systems fail — and how to fix them.
 
 As a member of **#AntiSec**, I believe in open-source ethics, exposing weaknesses for better security, and empowering developers to build stronger systems.
 
