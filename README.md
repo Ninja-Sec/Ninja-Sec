@@ -1,4 +1,4 @@
-# 🛡️ About Me: `ninjasec`  
+# 🛡️ About Me: `NinjaSec`  
 > *"Ethical" Hacker | Exploit "Researcher" | Game Modder | Coder*  
 > Member of **#AntiSec** — Committed to transparency, security research, and pushing boundaries responsibly.
 
