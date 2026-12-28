@@ -74,9 +74,8 @@ I enjoy exploring the inner workings of games — not to cheat, but to understan
 
 ## 📬 Let’s Connect
 
-- **Twitter**: [@ninjasec](https://twitter.com/ninjasec) *(if applicable)*
-- **Telegram**: `@ninjasec` *(if applicable)*
-- **Email**: `contact@ninjasec.dev` *(use responsibly)*
+- **Twitter**: [@AntiSecJester]([https://x.com/antisecjester]) *(if applicable)*
+- **Telegram**: `@AntiSecJester` *(if applicable)*
 
 ---
 
